@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <script>
+        const target = "http://localhost:3000/note/186533757a6bcb3";
+        fetch(target, {credentials: 'include'}).then(() => {
+            setTimeout(() => {
+                location.href = target;
+            }, 500);
+        });
+    </script>
+</body>
+</html>
